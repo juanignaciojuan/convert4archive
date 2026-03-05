@@ -1,6 +1,7 @@
-# convert_to_mp4.bat
+# convert4archive
 
 Script de Windows (`.bat`) para agrupar, concatenar y convertir videos a MP4 con FFmpeg, pensado para funcionar tambien en equipos sin GPU dedicada.
+Dedicado a obtener clips .mp4 de alta fidelidad y compatibles entre sistemas.
 
 ## Instrucciones Rapidas (inicio)
 
@@ -67,3 +68,4 @@ Script de Windows (`.bat`) para agrupar, concatenar y convertir videos a MP4 con
 - Audio: AAC `192k`, estereo.
 - Subtitulos: conversion a `mov_text` para compatibilidad MP4.
 - Archivos temporales: se crean en `_tmp_concat` y se eliminan al finalizar.
+
